@@ -1,0 +1,41 @@
+[
+  {
+    "id": "ADO-001",
+    "title": "As a user, I want a login button so that I can authenticate via email/password",
+    "description": "Implement a login feature that allows users to authenticate using their email and password credentials. The system should validate credentials, create a session, and redirect to the dashboard upon success.",
+    "type": "user_story",
+    "acceptanceCriteria": [
+      "Login form with email and password fields",
+      "Form validation for email format and password requirements",
+      "Error messages for invalid credentials",
+      "Successful login redirects to dashboard",
+      "Session token is stored securely"
+    ]
+  },
+  {
+    "id": "ADO-002",
+    "title": "As a developer, I need a REST API endpoint to fetch user profile data",
+    "description": "Create a secure API endpoint that returns user profile information including name, email, avatar, and preferences. The endpoint should require authentication and return appropriate error codes for unauthorized access.",
+    "type": "user_story",
+    "acceptanceCriteria": [
+      "GET /api/users/profile endpoint",
+      "Requires valid authentication token",
+      "Returns user data in JSON format",
+      "Handles 401 for unauthorized requests",
+      "Includes proper CORS headers"
+    ]
+  },
+  {
+    "id": "ADO-003",
+    "title": "Create MongoDB schema for user accounts",
+    "description": "Design and implement a MongoDB schema for storing user account information including authentication credentials, profile data, and metadata.",
+    "type": "task",
+    "acceptanceCriteria": [
+      "User model with email, password hash, name fields",
+      "Unique index on email field",
+      "Timestamps for created_at and updated_at",
+      "Validation for required fields",
+      "Password hashing before storage"
+    ]
+  }
+]

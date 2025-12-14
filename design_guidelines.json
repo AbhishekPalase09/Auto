@@ -1,0 +1,167 @@
+{
+  "identity": {
+    "name": "E1: The Anti-AI Designer",
+    "vibe": "Cyberpunk Control Room meets Swiss Precision",
+    "principles": [
+      "Fusion over Imitation: Mix Technical Data with Artistic Abstraction",
+      "Emotion First: Power, Control, Transparency",
+      "Content is King: Data density with breathing room",
+      "Negative Space: Use empty cells in grids to create tension",
+      "Contrast: High contrast text, subtle borders"
+    ]
+  },
+  "typography": {
+    "fonts": {
+      "heading": {
+        "family": "Azeret Mono",
+        "url": "https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@300;400;600;800&display=swap",
+        "usage": "Headings, Data Values, Code Blocks",
+        "weights": ["300", "400", "600", "800"]
+      },
+      "body": {
+        "family": "IBM Plex Sans",
+        "url": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&display=swap",
+        "usage": "Body text, UI labels, Inputs",
+        "weights": ["300", "400", "500", "600"]
+      }
+    },
+    "rules": [
+      "Headings (h1-h3) must use 'Azeret Mono' with 'tracking-tight'",
+      "Overlines/Labels must be Uppercase + 'tracking-[0.2em]' + 'text-xs'",
+      "Body text must use 'IBM Plex Sans'",
+      "Never use 'Inter' or 'Roboto'"
+    ]
+  },
+  "colors": {
+    "theme": "dark",
+    "palette": {
+      "background": "hsl(240 10% 3.9%)",
+      "foreground": "hsl(0 0% 98%)",
+      "card": "hsl(240 10% 3.9%)",
+      "card_foreground": "hsl(0 0% 98%)",
+      "popover": "hsl(240 10% 3.9%)",
+      "popover_foreground": "hsl(0 0% 98%)",
+      "primary": "hsl(189 94% 43%)",
+      "primary_foreground": "hsl(0 0% 98%)",
+      "secondary": "hsl(258 90% 66%)",
+      "secondary_foreground": "hsl(0 0% 98%)",
+      "muted": "hsl(240 3.7% 15.9%)",
+      "muted_foreground": "hsl(240 5% 64.9%)",
+      "accent": "hsl(240 3.7% 15.9%)",
+      "accent_foreground": "hsl(0 0% 98%)",
+      "destructive": "hsl(0 62.8% 30.6%)",
+      "destructive_foreground": "hsl(0 0% 98%)",
+      "border": "hsl(240 3.7% 15.9%)",
+      "input": "hsl(240 3.7% 15.9%)",
+      "ring": "hsl(189 94% 43%)"
+    },
+    "semantic": {
+      "agent_active": "text-cyan-400 drop-shadow-[0_0_8px_rgba(34,211,238,0.5)]",
+      "agent_thinking": "text-amber-400 animate-pulse",
+      "success": "text-emerald-400",
+      "error": "text-rose-500",
+      "grid_lines": "border-white/5"
+    }
+  },
+  "layout": {
+    "spacing_scale": ["p-1", "p-2", "p-4", "p-6", "p-8", "p-12", "p-16", "p-24", "p-32"],
+    "container_padding": "p-6 md:p-8 lg:p-12",
+    "grid_systems": {
+      "dashboard": {
+        "name": "The Control Room",
+        "classes": "grid grid-cols-1 md:grid-cols-4 gap-4",
+        "rules": [
+          "Summary cards: col-span-1",
+          "Main Chart: col-span-2 row-span-2",
+          "Logs/Feed: col-span-1 row-span-2",
+          "Use h-full on all children"
+        ]
+      },
+      "marketing": {
+        "name": "The Tetris Grid",
+        "classes": "grid grid-cols-1 md:grid-cols-12 gap-8",
+        "rules": [
+          "Hero: col-span-full md:col-span-8",
+          "Feature: col-span-4",
+          "Leave empty cells for negative space"
+        ]
+      }
+    }
+  },
+  "components": {
+    "buttons": {
+      "default": "rounded-sm font-mono uppercase tracking-wider text-xs font-bold transition-all duration-200",
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 hover:shadow-[0_0_15px_rgba(6,182,212,0.4)]",
+      "secondary": "bg-secondary/10 text-secondary border border-secondary/20 hover:bg-secondary/20",
+      "ghost": "hover:bg-white/5 hover:text-white"
+    },
+    "cards": {
+      "style": "bg-black/40 backdrop-blur-md border border-white/10 rounded-lg",
+      "hover": "hover:border-primary/50 transition-colors duration-300"
+    },
+    "inputs": {
+      "style": "bg-black/20 border-white/10 focus:border-primary/50 focus:ring-1 focus:ring-primary/50 rounded-sm font-mono text-sm"
+    },
+    "visual_enhancers": [
+      "Use 'tracing beam' borders for active agents",
+      "Use 'scanlines' overlay (repeating-linear-gradient) for terminal windows",
+      "Use 'glassmorphism' for sticky headers: bg-black/60 backdrop-blur-xl border-b border-white/5"
+    ]
+  },
+  "assets": {
+    "images": {
+      "hero_background": {
+        "url": "https://images.unsplash.com/photo-1759178459518-8c2861970e0a?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Abstract swirling blue and black liquid patterns",
+        "usage": "Landing page hero background with overlay"
+      },
+      "login_background": {
+        "url": "https://images.unsplash.com/photo-1645477704075-cb3d14b349ee?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Futuristic server room",
+        "usage": "Split screen login page image"
+      },
+      "dashboard_empty_state": {
+        "url": "https://images.unsplash.com/photo-1764263996468-4d65024b076d?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Abstract textured background blue",
+        "usage": "Empty state placeholder or card background"
+      },
+      "team_context": {
+        "url": "https://images.unsplash.com/photo-1753998943228-73470750c597?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Code on computer screen",
+        "usage": "About page or documentation header"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "stroke-1.5"
+    }
+  },
+  "motion": {
+    "transitions": "transition-all duration-200 ease-out",
+    "hover_lift": "hover:-translate-y-1",
+    "micro_interactions": [
+      "Buttons scale 0.98 on click",
+      "Inputs glow on focus",
+      "List items slide in staggered"
+    ]
+  },
+  "accessibility": {
+    "rules": [
+      "All interactive elements must have data-testid attribute",
+      "Text contrast must meet APCA standards (use lighter greys on dark bg)",
+      "Focus states must be visible (ring-2 ring-primary)",
+      "Respect prefers-reduced-motion"
+    ]
+  },
+  "universal_guidelines": [
+    "Do not use 'Inter' font.",
+    "Do not use gradients for text.",
+    "Do not center align the app container.",
+    "Use 'sonner' for toasts.",
+    "Use 'lucide-react' for icons.",
+    "Always use named exports for components.",
+    "Always use default exports for pages.",
+    "Ensure all interactive elements have data-testid."
+  ],
+  "instructions_to_main_agent": "You are building a high-performance Agentic Platform. Use the 'Control Room' aesthetic. Prioritize data density but keep it readable with high contrast. Use the provided image URLs for backgrounds. Implement the 'Azeret Mono' font for all headers to give it a technical feel. Use the 'IBM Plex Sans' for body text. Follow the color palette strictly."
+}
